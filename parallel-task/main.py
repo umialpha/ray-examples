@@ -23,3 +23,5 @@ object_references = [
 ]
 data = ray.get(object_references)
 print_runtime(data, start)
+
+time.sleep(999999999)
