@@ -18,5 +18,8 @@ def print_runtime(input_data, start_time):
 
 
 start = time.time()
-data = [retrieve(item) for item in range(8)]
+object_references = [
+    retrieve.remote(item) for item in range(8)
+]
+data = ray.get(object_references)
 print_runtime(data, start)
